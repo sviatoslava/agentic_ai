@@ -37,3 +37,6 @@ Router выбирает фиксированный маршрут; ReAct выб�
 - [Программа и лабораторные курса](https://github.com/hamzafarooq/multi-agent-course)
 - [Официальный бриф 3A/3B](https://github.com/hamzafarooq/multi-agent-course/blob/main/FDE-03-assignments/Assignment_3_Agentic_RAG/README.md)
 - [Demo Day](https://github.com/hamzafarooq/multi-agent-course/blob/main/modules/Module_7_Demo_Day/README.md)
+
+## Рабочая учебная версия
+[Запуск, код, тесты и ограничения](activation-desk/README.md)
